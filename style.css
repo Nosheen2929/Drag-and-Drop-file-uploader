@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    width: 400px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#drop-area {
+    border: 2px dashed #007bff;
+    padding: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#drop-area:hover {
+    background: #f0f8ff;
+}
+
+.progress-container {
+    width: 100%;
+    background: #ddd;
+    margin-top: 15px;
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: green;
+    transition: width 0.3s;
+}
+
+#preview {
+    margin-top: 20px;
+    max-width: 100%;
+    display: none;
+    border-radius: 10px;
+}
+
+#error {
+    color: red;
+    font-weight: bold;
+}
+
+#status {
+    color: green;
+    font-weight: bold;
+}

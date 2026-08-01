@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag & Drop File Uploader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Drag & Drop File Uploader</h2>
+
+        <div id="drop-area">
+            <p>Drag & Drop an Image Here</p>
+            <p>OR</p>
+            <input type="file" id="fileInput" accept="image/*">
+        </div>
+
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <p id="status"></p>
+        <p id="error"></p>
+
+        <img id="preview" alt="Image Preview">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
